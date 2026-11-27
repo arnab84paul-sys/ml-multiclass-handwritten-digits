@@ -1,0 +1,9 @@
+{
+  "instances_before": 1797,
+  "duplicates_removed": 0,
+  "instances_after": 1797,
+  "features": 64,
+  "classes": 10,
+  "missing_values": 0,
+  "imbalance_ratio": 1.052
+}
